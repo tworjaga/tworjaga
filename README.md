@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F6821F&center=true&vCenter=true&width=700&lines=Systems+Developer;Python+%7C+C+%7C+Rust+%7C+Go;Linux+Infrastructure+%7C+Automation;Backend+Developer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=600&color=F6821F&center=true&vCenter=true&width=700&lines=+Systems+Developer;Python+%7C+Rust+%7C+Go;Web+architecture+%7C+Automation;Backend+Developer"/>
 </p>
 
 ---
