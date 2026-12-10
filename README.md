@@ -129,7 +129,7 @@ I prefer understanding how things work instead of blindly relying on abstraction
 
 <p align="center">
 
-<a href="https://tworjaga.github.io/">
+<a href="https://twg.alexeysaltaganov.com/">
 <img src="https://img.shields.io/badge/github-portfolio-F6821F?logo=github&labelColor=161616"/>
 </a>
 
